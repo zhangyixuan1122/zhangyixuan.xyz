@@ -5,7 +5,7 @@ import { createMetadata, identity, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
   title: `项目｜${identity.name}的核心项目档案`,
-  description: '张译轩作为主要负责人和第一作者的公开项目档案：AI资源管家系统、智材学伴与AI交通路网分析系统。',
+  description: '张译轩（ZYX Lab）的项目档案：ThinkBridge AI 私人导师、智材学伴、AI资源管家系统与AI交通路网项目。',
   path: '/projects',
 });
 
@@ -29,6 +29,8 @@ export default function ProjectsPage() {
             <a href={sourceLinks.regional} target="_blank" rel="noreferrer">查看赛区报道 ↗</a>
             <a href={sourceLinks.national} target="_blank" rel="noreferrer">查看全国赛报道 ↗</a>
             <a href={sourceLinks.githubResourceManager} target="_blank" rel="noreferrer">GitHub 项目档案 ↗</a>
+            <a href={sourceLinks.giteeLab} target="_blank" rel="noreferrer">Gitee · ZYX Lab ↗</a>
+            <a href={sourceLinks.zhihuResourceManager} target="_blank" rel="noreferrer">知乎项目说明 ↗</a>
           </div>
         </div>
       </section>
@@ -72,13 +74,13 @@ export default function ProjectsPage() {
           <p className="eyebrow">PROJECT ARCHIVE · AI + MATERIALS · EDUCATION</p>
           <h2 id="project-two-title">智材学伴——面向中学生的AI材料科学探究式学习平台</h2>
           <p className="personal-role">主要负责人 / 第一作者：张译轩</p>
-          <p>根据2026年8月公开报道，该作品参加全球AI+材料创新应用大赛 AI+教育赛道，通过初赛并入围决赛。报道未提供完整技术文档，因此本站不补写其未公开的功能、指标或实现方式。</p>
+          <p>该作品进入2026年全球AI+材料创新应用大赛决赛，在清华大学完成展示与现场答辩，并获得优秀奖（证书所载）及赛事认可。公开报道记录了课程检索、AI辅助答疑和虚拟材料实验等设计；未公开的教学效果不作推断。</p>
           <dl className="project-facts">
             <div><dt>方向</dt><dd>AI + 材料科学 + 教育</dd></div>
-            <div><dt>公开状态</dt><dd>初赛通过 / 入围决赛</dd></div>
-            <div><dt>来源</dt><dd>2026.08 公开报道</dd></div>
+            <div><dt>公开状态</dt><dd>决赛答辩完成 / 优秀奖</dd></div>
+            <div><dt>来源</dt><dd>2026.10.06 公开报道及证书</dd></div>
           </dl>
-          <a className="text-link" href={sourceLinks.materials} target="_blank" rel="noreferrer">核验公开报道 <span aria-hidden="true">↗</span></a>
+          <div className="source-inline"><a href="/articles/zhicai-xueban/">完整项目记录 →</a><a href={sourceLinks.materials} target="_blank" rel="noreferrer">学校初赛报道 ↗</a><a href={sourceLinks.materialsPreliminaryReprint} target="_blank" rel="noreferrer">初赛搜狐转载 ↗</a><a href={sourceLinks.materialsFinal} target="_blank" rel="noreferrer">决赛报道 ↗</a><a href={sourceLinks.githubMaterials} target="_blank" rel="noreferrer">GitHub 档案 ↗</a></div>
         </div>
       </section>
 
@@ -98,6 +100,28 @@ export default function ProjectsPage() {
         </div>
       </section>
 
+      <section className="secondary-project" aria-labelledby="thinkbridge-title">
+        <div className="project-number">04</div>
+        <div>
+          <p className="eyebrow">PROJECT ARCHIVE · AI EDUCATION</p>
+          <h2 id="thinkbridge-title">ThinkBridge — AI 私人导师</h2>
+          <p className="personal-role">项目开发：张译轩 / ZYX Lab</p>
+          <p>帮助学生从看懂答案走向独立解题：先诊断，提供分级提示，撤去帮助后独立检测，再记录学习反馈。项目处于原型验证阶段，实际教学效果仍待验证。</p>
+          <div className="source-inline">
+            <a href="/articles/thinkbridge/">项目与验证记录 →</a>
+            <a href={sourceLinks.githubThinkBridge} target="_blank" rel="noreferrer">GitHub 档案 ↗</a>
+            <a href={sourceLinks.thinkBridgeCrp} target="_blank" rel="noreferrer">CRP 公开设计 ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="note-panel">
+        <p className="eyebrow">GITEE · PUBLIC ARCHIVES</p>
+        <h2>国内公开技术档案</h2>
+        <p>下列 Gitee 仓库与 GitHub 共同构成张译轩的公开技术身份与项目说明入口。仓库仅收录适宜公开的内容。</p>
+        <div className="source-inline"><a href={sourceLinks.giteeProfile} target="_blank" rel="noreferrer">张译轩公开档案 ↗</a><a href={sourceLinks.giteeLab} target="_blank" rel="noreferrer">ZYX Lab ↗</a><a href={sourceLinks.giteeWebsite} target="_blank" rel="noreferrer">个人官网源代码 ↗</a></div>
+      </section>
+      <section className="note-panel"><p className="eyebrow">PUBLIC PORTFOLIO</p><p><a href={sourceLinks.githubPortfolio} target="_blank" rel="noreferrer">查看完整 GitHub 科技作品集 ↗</a></p></section>
     </SiteShell>
   );
 }

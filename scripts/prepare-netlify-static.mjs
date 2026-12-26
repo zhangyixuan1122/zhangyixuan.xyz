@@ -9,10 +9,15 @@ const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://zhangyixuan.xyz')
   .trim()
   .replace(/\/$/, '');
 
+const revised = new Set(['/', '/about', '/timeline', '/projects', '/research', '/competitions', '/awards', '/media', '/campus', '/articles', '/articles/zhang-yixuan-profile', '/articles/zhicai-xueban', '/articles/thinkbridge', '/articles/systems-practice-path', '/contact']);
+
+const restored = new Set(['/articles/ai-aerospace-practice', '/articles/resource-manager-thinking', '/articles/technology-team-practice']);
+
 const pages = [
   '/', '/about', '/timeline', '/projects', '/research', '/competitions', '/awards',
   '/media', '/campus', '/articles', '/articles/zhang-yixuan-profile', '/articles/ai-resource-manager',
-  '/articles/competition-record', '/articles/zhicai-xueban',
+  '/articles/competition-record', '/articles/zhicai-xueban', '/articles/thinkbridge',
+  '/articles/ai-aerospace-practice', '/articles/resource-manager-thinking', '/articles/technology-team-practice',
   '/articles/baoding-innovation-record', '/articles/aircraft-digital-challenge',
   '/articles/systems-practice-path', '/articles/team-records-and-collaboration',
   '/contact',
@@ -39,7 +44,7 @@ function destinationFor(sourcePath) {
 function sitemapXml() {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((page) => {
     const url = page === '/' ? `${siteUrl}/` : `${siteUrl}${page}/`;
-    const lastModified = page.startsWith('/articles/') ? '2026-09-11' : '2026-09-09';
+    const lastModified = revised.has(page) ? '2026-12-26' : restored.has(page) ? '2026-09-13' : page.startsWith('/articles/') ? '2026-09-11' : '2026-09-09';
     const priority = page === '/' ? '1.0' : ['/about', '/timeline', '/projects', '/research', '/competitions', '/awards'].includes(page) ? '0.9' : '0.7';
     const frequency = page.startsWith('/articles') ? 'monthly' : 'weekly';
     return `  <url><loc>${url}</loc><lastmod>${lastModified}</lastmod><changefreq>${frequency}</changefreq><priority>${priority}</priority></url>`;

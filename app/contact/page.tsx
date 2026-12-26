@@ -18,9 +18,10 @@ export default function ContactPage() {
       <section className="contact-grid">
         <article>
           <p className="eyebrow">PUBLIC CONTACT</p>
-          <h2>GitHub 是当前公开技术入口。</h2>
-          <p>通过 GitHub 的 ZYX Lab 主页查看经本人确认可公开的项目档案与官网源代码；本站暂不公开电话、即时通讯账号或其他私人联系方式。</p>
+          <h2>技术档案与公开写作入口。</h2>
+          <p>通过 GitHub、Gitee、知乎与今日头条公开文章查看经本人确认可公开的项目档案、官网源代码与实践写作；本站暂不公开电话、即时通讯账号或其他私人联系方式。</p>
           <a className="text-link" href={sourceLinks.github} target="_blank" rel="noreferrer">访问张译轩的 GitHub <span aria-hidden="true">↗</span></a>
+          <div className="source-inline"><a href={sourceLinks.gitee} target="_blank" rel="noreferrer">Gitee · ZYX Lab ↗</a><a href={sourceLinks.zhihu} target="_blank" rel="noreferrer">知乎 · 张译轩 ↗</a><a href={sourceLinks.toutiaoProfileArticle} target="_blank" rel="noreferrer">今日头条 · 公开写作 ↗</a></div>
         </article>
         <article>
           <p className="eyebrow">FACT CORRECTION</p>

@@ -2,28 +2,20 @@ import type { Metadata } from 'next';
 
 import { JsonLd } from '@/app/components/schema';
 import { PageHero, SiteShell } from '@/app/components/site-shell';
-import { canonicalUrl, createMetadata, identity, sourceLinks } from '@/app/lib/site';
+import { canonicalUrl, createMetadata, identity, personSchema, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
   title: `关于 ${identity.name}｜公开人物档案`,
-  description: `${identity.name}（${identity.englishName}）的公开人物档案：保定三中科技队队长、项目负责人、第一作者及其科技创新路径。`,
+  description: `${identity.name}（${identity.englishName} / ZYX Lab）的公开档案：ThinkBridge、智材学伴、全国青少年航天创新大赛一等奖及可核验的科技创新经历。`,
   path: '/about',
 });
 
 const profileSchema = {
   '@context': 'https://schema.org',
   '@type': 'ProfilePage',
-  mainEntity: {
-    '@type': 'Person',
-    name: identity.name,
-    alternateName: identity.englishName,
-    url: canonicalUrl('/about'),
-    description: identity.description,
-    affiliation: { '@type': 'Organization', name: identity.school },
-    jobTitle: identity.title,
-    sameAs: [sourceLinks.github],
-    knowsAbout: ['人工智能', '航空航天', '机器人', '智能系统', '科技创新'],
-  },
+  '@id': `${canonicalUrl('/about')}#profile`,
+  url: canonicalUrl('/about'),
+  mainEntity: { ...personSchema, '@context': undefined },
 };
 
 export default function AboutPage() {
@@ -61,10 +53,13 @@ export default function AboutPage() {
             2026年，张译轩作为项目主要负责人，凭该项目先获全国青少年航天创新大赛京津冀赛区选拔赛高中组一等奖，后获全国总决赛高中组一等奖。协作成员信息只在项目记录中作次级呈现；相关事实可在下方公开报道中交叉核验。
           </p>
           <p>
-            2026年8月的公开报道还显示，张译轩凭《智材学伴——面向中学生的AI材料科学探究式学习平台》通过全球AI+材料创新应用大赛初赛、入围决赛；该记录为入围信息，不表述为获奖。
+            2026年，张译轩凭《智材学伴——面向中学生的AI材料科学探究式学习平台》进入全球AI+材料创新应用大赛决赛，在清华大学完成现场答辩。9月29日赛事闭幕，作品获优秀奖（证书所载奖项）；同期参加科创训练营并取得结业证书。10月6日公开报道确认决赛与训练营经历。
           </p>
           <p>
             2026年公开的《第40届保定市青少年科技创新大赛获奖项目名单》还载明，张译轩与田运嘉、付家瑄以《广深组合型人工智能交通路网分析系统》获得三等奖。
+          </p>
+          <p>
+            2026年12月，张译轩推进 ThinkBridge AI 私人导师项目，探索诊断、分级提示与独立检测的共同推理协议（CRP）；公开本地功能演示已提交广州 neXus AI 黑客松检查点2，真实学习效果仍待验证。
           </p>
           <p>
             已有个人资料还记录了其在机器人、飞行器数智挑战、科技节展示、校园组织和长期科技实践中的经历。未附公开链接的条目在本站以“既有个人资料”标识，不作为外部报道或公开核验事实表述。
@@ -72,9 +67,14 @@ export default function AboutPage() {
           <div className="source-inline">
             <a href={sourceLinks.regional} target="_blank" rel="noreferrer">京津冀赛区公开报道 ↗</a>
             <a href={sourceLinks.national} target="_blank" rel="noreferrer">全国总决赛公开报道 ↗</a>
-            <a href={sourceLinks.materials} target="_blank" rel="noreferrer">AI+材料大赛公开报道 ↗</a>
+            <a href={sourceLinks.materials} target="_blank" rel="noreferrer">AI+材料大赛学校初赛报道 ↗</a>
+            <a href={sourceLinks.materialsPreliminaryReprint} target="_blank" rel="noreferrer">初赛搜狐转载报道 ↗</a>
+            <a href={sourceLinks.materialsFinal} target="_blank" rel="noreferrer">AI+材料大赛决赛与训练营报道 ↗</a>
             <a href={sourceLinks.localInnovation} target="_blank" rel="noreferrer">保定市科创大赛获奖名单（PDF） ↗</a>
             <a href={sourceLinks.github} target="_blank" rel="noreferrer">GitHub · ZYX Lab ↗</a>
+            <a href={sourceLinks.gitee} target="_blank" rel="noreferrer">Gitee · ZYX Lab ↗</a>
+            <a href={sourceLinks.zhihu} target="_blank" rel="noreferrer">知乎 · 张译轩ZYX Lab ↗</a>
+            <a href="/articles/thinkbridge/">ThinkBridge 项目说明 →</a>
             <a href="/timeline/">完整时间线 →</a>
             <a href="/research/">研究与探索 →</a>
           </div>

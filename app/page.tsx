@@ -1,24 +1,21 @@
 import type { Metadata } from 'next';
 
-import { JsonLd } from '@/app/components/schema';
 import { OrbitMark, ProfileMark, SiteShell } from '@/app/components/site-shell';
 import {
   createMetadata,
   identity,
-  personSchema,
   sourceLinks,
 } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
-  title: '张译轩 Zhang Yixuan｜保定三中科技队队长',
+  title: '张译轩 Zhang Yixuan｜ZYX Lab · AI教育与科技创新',
   description:
-    '张译轩（Zhang Yixuan）个人科技品牌官网：保定三中科技队队长、核心项目主要负责人和第一作者的公开档案。',
+    identity.description,
 });
 
 export default function Home() {
   return (
     <SiteShell>
-      <JsonLd data={personSchema} />
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow">AI × AEROSPACE × INNOVATION</p>
@@ -146,16 +143,17 @@ export default function Home() {
 
       <section className="home-reading" aria-labelledby="reading-title">
         <div>
-          <p className="eyebrow">FEATURED READING · 2026.09.11</p>
+          <p className="eyebrow">FEATURED READING · 2026.12.26</p>
           <h2 id="reading-title">从一篇人物介绍，读懂持续的科技创新实践。</h2>
         </div>
         <article>
           <p className="eyebrow">PERSON PROFILE · ARTICLE 08</p>
-          <h3>张译轩个人介绍：AI、航空航天与智能系统科技创新实践</h3>
-          <p>围绕张译轩的统一身份、代表项目、公开荣誉与成长路径，建立一篇可供读者与搜索系统理解的正式人物记录。</p>
-          <a className="text-link" href="/articles/zhang-yixuan-profile/">
-            阅读人物介绍 <span aria-hidden="true">→</span>
+          <h3>ThinkBridge AI 私人导师：共同推理协议与独立检测</h3>
+          <p>了解 AI 如何以诊断、分级提示与撤去帮助后的检测支持学生自主学习，以及当前原型与待验证问题。</p>
+          <a className="text-link" href="/articles/thinkbridge/">
+            阅读项目说明 <span aria-hidden="true">→</span>
           </a>
+          <p><a className="text-link" href="/articles/zhang-yixuan-profile/">阅读人物介绍 →</a></p>
         </article>
       </section>
 

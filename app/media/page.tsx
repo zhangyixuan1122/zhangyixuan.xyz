@@ -11,6 +11,41 @@ export const metadata: Metadata = createMetadata({
 
 const reports = [
   {
+    date: '2026.10.06',
+    label: 'PUBLIC REPORT · FINAL & TRAINING CAMP',
+    title: '走进清华，走向前沿！全球AI+材料创新应用大赛决赛记录',
+    summary: '公开报道确认张译轩在清华大学完成《智材学伴》决赛答辩，作品获得认可，并参加科创训练营取得结业证书。具体奖项以证书为准。',
+    href: sourceLinks.materialsFinal,
+  },
+  {
+    date: '2026.09.12',
+    label: 'TOUTIAO · PERSONAL PUBLIC WRITING',
+    title: '我为什么关注 AI 与航空航天：一名高中生的科技创新实践',
+    summary: '作者自己的公开实践记录，不作为第三方报道或获奖核验来源。',
+    href: sourceLinks.toutiaoProfileArticle,
+  },
+  {
+    date: '2026.09.12',
+    label: 'TOUTIAO · PERSONAL PUBLIC WRITING',
+    title: '从资源管理问题出发：月球/火星基地 AI 资源管家系统的设计思路',
+    summary: '作者对代表项目的公开思考；竞赛事实以学校和赛事公开报道为准。',
+    href: sourceLinks.toutiaoResourceManager,
+  },
+  {
+    date: '2026.09.12',
+    label: 'TOUTIAO · PERSONAL PUBLIC WRITING',
+    title: '科技队队长的项目复盘：高中生如何把兴趣变成持续实践',
+    summary: '个人项目推进与持续学习的公开复盘。',
+    href: sourceLinks.toutiaoTeamPractice,
+  },
+  {
+    date: '2026.08.25',
+    label: 'SOHU · REPRINTED PUBLIC REPORT',
+    title: '站上清华舞台！保定三中学子入围全球AI材料创新应用大赛决赛！',
+    summary: '搜狐转载的初赛入围及训练营、技术沙龙记录。',
+    href: sourceLinks.materialsPreliminaryReprint,
+  },
+  {
     date: '2026.08.25',
     label: 'EDUCATION PUBLIC ACCOUNT · PRIMARY SOURCE',
     title: '站上清华舞台！保定三中学子入围全球AI材料创新应用大赛决赛！',

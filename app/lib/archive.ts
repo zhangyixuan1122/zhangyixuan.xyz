@@ -32,11 +32,11 @@ export const awards: ArchiveRecord[] = [
     evidence: { label: '公开来源', href: sourceLinks.regional, note: '教育公众号公开报道' },
   },
   {
-    id: 'materials-finalist-2026', period: '2026.08', category: '科技竞赛',
-    title: '全球AI+材料创新应用大赛入围决赛',
-    summary: '张译轩的《智材学伴——面向中学生的AI材料科学探究式学习平台》通过初赛、入围决赛；此为入围记录，并非获奖记录。',
-    personalRole: '主要负责人 / 第一作者：张译轩',
-    evidence: { label: '公开来源', href: sourceLinks.materials, note: '教育公众号公开报道' },
+    id: 'materials-finalist-2026', period: '2026.09', category: '科技竞赛',
+    title: '全球AI+材料创新应用大赛优秀奖',
+    summary: '《智材学伴——面向中学生的AI材料科学探究式学习平台》完成决赛现场答辩，作品获优秀奖（证书所载，团队项目）。2026年10月6日公开报道确认赛事认可。',
+    personalRole: '项目开发与答辩：张译轩',
+    evidence: { label: '公开来源', href: sourceLinks.materialsFinal, note: '决赛公开报道；优秀奖见证书' },
   },
   {
     id: 'baoding-innovation-2026', period: '2026.03', category: '科技竞赛',
@@ -72,9 +72,9 @@ export const projects: ArchiveRecord[] = [
   {
     id: 'zhicai-xueban', period: '2026', category: 'AI × 材料科学 × 教育',
     title: '智材学伴——面向中学生的AI材料科学探究式学习平台',
-    summary: '张译轩作为主要负责人和第一作者参加全球AI+材料创新应用大赛AI+教育赛道，通过初赛、入围决赛；公开报道还记录了后续训练营与技术沙龙学习。',
-    personalRole: '主要负责人 / 第一作者：张译轩',
-    evidence: { label: '公开来源', href: sourceLinks.materials, note: '教育公众号公开报道' },
+    summary: '参加全球AI+材料创新应用大赛，完成清华大学现场答辩，作品获优秀奖（证书所载），并参加科创训练营。',
+    personalRole: '项目开发与答辩：张译轩',
+    evidence: { label: '公开来源', href: sourceLinks.materialsFinal, note: '决赛与训练营公开报道' },
   },
   {
     id: 'traffic-network', period: '2026', category: '人工智能 × 交通系统',
@@ -105,10 +105,10 @@ export const campusPractice: ArchiveRecord[] = [
     evidence: { label: '既有个人资料', note: '长期实践记录' },
   },
   {
-    id: 'innovation-camp', period: '在校期间', category: '科创学习',
+    id: 'innovation-camp', period: '2026.09', category: '科创学习',
     title: '参与AI+材料创新应用相关科创训练营',
-    summary: '作为AI+材料创新应用方向学习与项目实践的补充经历；不将训练营参与表述为获奖。',
-    evidence: { label: '公开来源', href: sourceLinks.materials, note: '教育公众号公开报道' },
+    summary: '完成全球AI+材料创新应用大赛科创训练营课程与实践并取得结业证书；结业与竞赛奖项为不同记录。',
+    evidence: { label: '公开来源', href: sourceLinks.materialsFinal, note: '2026.10.06 公开报道' },
   },
   {
     id: 'materials-salons', period: '2026.06 — 07', category: '科创学习',
@@ -126,4 +126,5 @@ export const timeline: ArchiveRecord[] = [
   awards.find((item) => item.id === 'aerospace-national-2026')!,
   awards.find((item) => item.id === 'materials-finalist-2026')!,
   ...campusPractice,
+  { id: 'thinkbridge-2026', period: '2026.12', category: 'AI教育', title: 'ThinkBridge AI 私人导师', summary: '公开共同推理协议设计及本地独立检测功能演示；教育成效仍待验证。', personalRole: '项目开发：张译轩', evidence: { label: '公开来源', href: sourceLinks.thinkBridgeCrp, note: 'GitHub 公开项目设计' } },
 ];

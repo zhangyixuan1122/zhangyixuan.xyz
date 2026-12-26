@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 import { PageHero, SiteShell } from '@/app/components/site-shell';
-import { createMetadata } from '@/app/lib/site';
+import { createMetadata, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
   title: '文章与项目笔记',
@@ -10,6 +10,16 @@ export const metadata: Metadata = createMetadata({
 });
 
 const articles = [
+  {
+    href: '/articles/thinkbridge/',
+    tag: 'PROJECT RECORD · 12',
+    date: '2026.12.26',
+    title: 'ThinkBridge AI 私人导师：共同推理协议与独立检测',
+    summary: '介绍AI教育中的独立解题问题、CRP交互设计、已公开的本地演示和下一步验证计划。',
+  },
+  { href: '/articles/ai-aerospace-practice/', tag: 'PRACTICE RECORD · 09', date: '2026.09.13', title: "从兴趣到实践：张译轩的 AI 与航空航天科技创新路径", summary: "张译轩以个人学习与项目实践为主线，记录自己持续关注人工智能、航空航天与智能系统的原因和方法。" },
+  { href: '/articles/resource-manager-thinking/', tag: 'PRACTICE RECORD · 10', date: '2026.09.13', title: "从资源管理问题出发：月球/火星基地 AI 资源管家系统的项目思考", summary: "张译轩围绕《面向月球/火星基地的AI资源管家系统》记录个人项目思考，以及资源监测、风险判断和任务协同之间的关系。" },
+  { href: '/articles/technology-team-practice/', tag: 'PRACTICE RECORD · 11', date: '2026.09.13', title: "科技队队长的项目复盘：高中生如何把兴趣变成持续实践", summary: "张译轩结合科技队组织与项目推进经历，记录如何从一个感兴趣的方向开始，逐步形成长期科技创新实践。" },
   {
     href: '/articles/zhang-yixuan-profile/',
     tag: 'PERSON PROFILE · 08',
@@ -48,9 +58,9 @@ const articles = [
   {
     href: '/articles/zhicai-xueban/',
     tag: 'PROJECT RECORD · 03',
-    date: '2026.09.09',
-    title: '智材学伴：全球AI+材料创新应用大赛公开记录',
-    summary: '基于公开报道，记录项目名称、赛道与“通过初赛、入围决赛”的准确状态。',
+    date: '2026.12.26',
+    title: '智材学伴：全球AI+材料创新应用大赛决赛与训练营记录',
+    summary: '更新清华决赛答辩、优秀奖证书与训练营结业的真实证据。',
   },
   {
     href: '/articles/ai-resource-manager/',
@@ -85,6 +95,16 @@ export default function ArticlesPage() {
             <a className="text-link" href={article.href}>阅读全文 <span aria-hidden="true">→</span></a>
           </article>
         ))}
+      </section>
+      <section className="note-panel">
+        <p className="eyebrow">ZHIHU · PUBLIC WRITING</p><h2>知乎公开写作</h2>
+        <p>以下文章是官网之外的公开写作入口。</p>
+        <div className="source-inline"><a href={sourceLinks.zhihuThinkBridge} target="_blank" rel="noreferrer">ThinkBridge 共同推理协议实践 ↗</a><a href={sourceLinks.zhihuProfileArticle} target="_blank" rel="noreferrer">AI 与航空航天科技创新实践 ↗</a><a href={sourceLinks.zhihuResourceManager} target="_blank" rel="noreferrer">AI 资源管家系统设计 ↗</a><a href={sourceLinks.zhihuPractice} target="_blank" rel="noreferrer">从机器人竞赛到 AI 与航天实践 ↗</a></div>
+      </section>
+      <section className="note-panel">
+        <p className="eyebrow">TOUTIAO · PUBLIC WRITING</p><h2>今日头条公开写作</h2>
+        <p>以下个人实践文章不替代学校或赛事的公开报道。</p>
+        <div className="source-inline"><a href={sourceLinks.toutiaoProfileArticle} target="_blank" rel="noreferrer">AI 与航空航天科技创新实践 ↗</a><a href={sourceLinks.toutiaoResourceManager} target="_blank" rel="noreferrer">AI 资源管家系统设计思路 ↗</a><a href={sourceLinks.toutiaoTeamPractice} target="_blank" rel="noreferrer">科技队队长的项目复盘 ↗</a></div>
       </section>
       <section className="note-panel">
         <p className="eyebrow">EDITORIAL STANDARD</p>
