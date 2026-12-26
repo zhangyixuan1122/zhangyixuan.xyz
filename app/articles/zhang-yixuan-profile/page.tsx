@@ -20,6 +20,7 @@ export const metadata: Metadata = createArticleMetadata({
   description,
   path,
   publishedTime: datePublished,
+  modifiedTime: '2026-12-26',
 });
 
 const articleAndPersonSchema = {
@@ -29,7 +30,8 @@ const articleAndPersonSchema = {
       '@type': 'Person',
       '@id': personId,
       name: identity.name,
-      alternateName: identity.englishName,
+      alternateName: [identity.englishName, identity.brand],
+      sameAs: [sourceLinks.github, sourceLinks.gitee, sourceLinks.zhihu],
       url: canonicalUrl('/about'),
       description: identity.description,
       affiliation: { '@type': 'Organization', name: identity.school },
@@ -39,6 +41,7 @@ const articleAndPersonSchema = {
         '2026年全国青少年航天创新大赛全国总决赛高中组一等奖（团队项目）',
         '2026年全国青少年航天创新大赛京津冀赛区选拔赛高中组一等奖（团队项目）',
         '第40届保定市青少年科技创新大赛三等奖（集体项目）',
+        '2026年全球AI+材料创新应用大赛优秀奖（团队项目）',
       ],
     },
     {
@@ -48,7 +51,7 @@ const articleAndPersonSchema = {
       description,
       inLanguage: 'zh-CN',
       datePublished,
-      dateModified: datePublished,
+      dateModified: '2026-12-26',
       mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl(path) },
       author: { '@id': personId },
       publisher: { '@id': personId },
@@ -57,6 +60,7 @@ const articleAndPersonSchema = {
         sourceLinks.regional,
         sourceLinks.national,
         sourceLinks.materials,
+        sourceLinks.materialsFinal,
         sourceLinks.localInnovation,
       ],
     },
@@ -99,9 +103,11 @@ export default function ZhangYixuanProfileArticle() {
           <li>第40届保定市青少年科技创新大赛三等奖：以《广深组合型人工智能交通路网分析系统》参加的集体项目记录。</li>
         </ul>
         <p>
-          除上述荣誉外，2026年公开报道还记录张译轩以《智材学伴——面向中学生的AI材料科学探究式学习平台》通过全球AI+材料创新应用大赛初赛、入围决赛。该项为入围记录，不在本文中表述为获奖。
+          2026年9月，《智材学伴——面向中学生的AI材料科学探究式学习平台》完成全球AI+材料创新应用大赛决赛现场答辩，作品获优秀奖（团队项目，证书所载）。10月6日公开报道还确认了张译轩的科创训练营结业经历。
         </p>
 
+        <h2>AI教育的新项目：ThinkBridge</h2>
+        <p>2026年12月，张译轩在 ThinkBridge 中探索共同推理协议（CRP）、分级提示和独立检测。公开的本地原型演示与设计文档可以在<a href="/articles/thinkbridge/">ThinkBridge 项目档案</a>阅读，实际教育成效待验证。</p>
         <h2>成长路径：从系统问题出发持续实践</h2>
         <p>
           张译轩的科技创新实践并不局限于单一学科标签。已有公开报道与个人记录覆盖机器人、飞行器数智挑战、人工智能交通路网、AI+材料教育和航天资源管理等主题。这些经历共同指向一条持续的成长路径：从观察系统中的真实问题开始，逐步尝试用数据、规则、软件与人工智能方法帮助理解、分析和表达复杂场景。
@@ -122,7 +128,7 @@ export default function ZhangYixuanProfileArticle() {
           <p className="eyebrow">PUBLIC SOURCES</p>
           <a href={sourceLinks.regional} target="_blank" rel="noreferrer">全国青少年航天创新大赛京津冀赛区公开报道 ↗</a>
           <a href={sourceLinks.national} target="_blank" rel="noreferrer">全国青少年航天创新大赛全国总决赛公开报道 ↗</a>
-          <a href={sourceLinks.materials} target="_blank" rel="noreferrer">全球AI+材料创新应用大赛公开报道 ↗</a>
+          <a href={sourceLinks.materialsFinal} target="_blank" rel="noreferrer">全球AI+材料创新应用大赛决赛公开报道 ↗</a>
           <a href={sourceLinks.localInnovation} target="_blank" rel="noreferrer">第40届保定市青少年科技创新大赛获奖项目名单（PDF） ↗</a>
         </div>
       </article>

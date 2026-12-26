@@ -62,6 +62,8 @@ export function SiteFooter() {
         <p className="eyebrow">PERSONAL RESEARCH ARCHIVE</p>
         <p>{identity.name} · {identity.englishName} · 保定三中科技队队长</p>
         <a className="footer-github" href={sourceLinks.github} target="_blank" rel="noreferrer">GitHub · ZYX Lab ↗</a>
+        {' · '}<a className="footer-github" href={sourceLinks.gitee} target="_blank" rel="noreferrer">Gitee · ZYX Lab ↗</a>
+        {' · '}<a className="footer-github" href={sourceLinks.zhihu} target="_blank" rel="noreferrer">知乎 · 张译轩ZYX Lab ↗</a>
       </div>
       <p className="footer-note">
         本站仅收录公开、可核验的项目与经历；不公开个人联系方式、住址、日常行程等隐私信息。
