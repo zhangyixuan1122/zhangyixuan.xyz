@@ -22,6 +22,7 @@ const pages = [
   '/articles/competition-record',
   '/articles/zhicai-xueban',
   '/articles/thinkbridge',
+  '/articles/public-project-records',
   '/articles/ai-aerospace-practice', '/articles/resource-manager-thinking', '/articles/technology-team-practice',
   '/articles/baoding-innovation-record',
   '/articles/aircraft-digital-challenge',
@@ -33,7 +34,7 @@ const pages = [
 export default function sitemap(): MetadataRoute.Sitemap {
   return pages.map((path) => ({
     url: canonicalUrl(path),
-    lastModified: new Date(revised.has(path) ? '2026-12-26' : restored.has(path) ? '2026-09-13' : path.startsWith('/articles/') ? '2026-09-11' : '2026-09-09'),
+    lastModified: new Date(path === '/articles/public-project-records' || path === '/articles' ? '2026-12-28' : revised.has(path) ? '2026-12-26' : restored.has(path) ? '2026-09-13' : path.startsWith('/articles/') ? '2026-09-11' : '2026-09-09'),
     changeFrequency: path.startsWith('/articles') ? 'monthly' : 'weekly',
     priority: path === '/' ? 1 : ['/about', '/timeline', '/projects', '/research', '/competitions', '/awards'].includes(path) ? 0.9 : 0.7,
   }));
