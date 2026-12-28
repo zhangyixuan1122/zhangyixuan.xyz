@@ -11,6 +11,13 @@ export const metadata: Metadata = createMetadata({
 
 const articles = [
   {
+    href: '/articles/public-project-records/',
+    tag: 'PUBLIC RECORD · 13',
+    date: '2026.12.28',
+    title: '把项目讲清楚：张译轩的公开档案记录方法',
+    summary: '以智材学伴为例，说明项目事实、个人职责和公开来源如何对应。',
+  },
+  {
     href: '/articles/thinkbridge/',
     tag: 'PROJECT RECORD · 12',
     date: '2026.12.26',
