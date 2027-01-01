@@ -30,8 +30,8 @@ export const metadata: Metadata = {
   creator: identity.name,
   publisher: identity.name,
   icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
+    icon: '/favicon.png',
+    shortcut: '/favicon.png',
   },
   verification: {
     other: {
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
       url: '/og.png',
       width: 1200,
       height: 630,
-      alt: '张译轩｜保定三中科技队队长｜AI、航空航天与智能系统',
+      alt: '张译轩 Zhang Yixuan · ZYX Lab，配图为 NASA 阿波罗 17 号月面考察',
     }],
   },
   twitter: {

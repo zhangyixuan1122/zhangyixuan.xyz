@@ -5,7 +5,10 @@ const root = process.cwd();
 const clientDirectory = path.join(root, 'dist', 'client');
 const prerenderDirectory = path.join(root, 'dist', 'server', 'prerendered-routes');
 const outputDirectory = path.join(root, '.netlify-static');
-const hackathonPages = new Set(['/', '/about', '/timeline', '/projects', '/competitions', '/awards']);
+const updatedPages = new Set([
+  '/', '/about', '/timeline', '/projects', '/research', '/competitions', '/awards',
+  '/media', '/campus', '/articles', '/contact', '/articles/competition-record', '/articles/ai-resource-manager',
+]);
 const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://zhangyixuan.xyz')
   .trim()
   .replace(/\/$/, '');
@@ -46,7 +49,7 @@ function destinationFor(sourcePath) {
 function sitemapXml() {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((page) => {
     const url = page === '/' ? `${siteUrl}/` : `${siteUrl}${page}/`;
-    const lastModified = hackathonPages.has(page) ? '2027-01-01' : page === '/articles/public-project-records' || page === '/articles' ? '2026-12-28' : revised.has(page) ? '2026-12-26' : restored.has(page) ? '2026-09-13' : page.startsWith('/articles/') ? '2026-09-11' : '2026-09-09';
+    const lastModified = updatedPages.has(page) ? '2027-01-02' : page === '/articles/public-project-records' || page === '/articles' ? '2026-12-28' : revised.has(page) ? '2026-12-26' : restored.has(page) ? '2026-09-13' : page.startsWith('/articles/') ? '2026-09-11' : '2026-09-09';
     const priority = page === '/' ? '1.0' : ['/about', '/timeline', '/projects', '/research', '/competitions', '/awards'].includes(page) ? '0.9' : '0.7';
     const frequency = page.startsWith('/articles') ? 'monthly' : 'weekly';
     return `  <url><loc>${url}</loc><lastmod>${lastModified}</lastmod><changefreq>${frequency}</changefreq><priority>${priority}</priority></url>`;

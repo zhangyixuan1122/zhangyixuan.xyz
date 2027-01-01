@@ -13,10 +13,10 @@ export const metadata: Metadata = createMetadata({
 
 export default function CompetitionsPage() {
   return (
-    <SiteShell>
+    <SiteShell current="/competitions/">
       <JsonLd data={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${identity.name}科技竞赛记录`, url: canonicalUrl('/competitions') }} />
-      <PageHero eyebrow="ZHANG YIXUAN · COMPETITIONS" title="张译轩的科技竞赛记录">
-        <p>从机器人竞赛、飞行器数智挑战到航天创新和跨年黑客松，记录张译轩在不同团队中承担的工作、参赛作品与比赛结果。</p>
+      <PageHero eyebrow="ZHANG YIXUAN · COMPETITIONS" title="科技竞赛">
+        <p>从机器人、飞行器，到航天大赛与跨年黑客松。这里记录了每次参赛的作品、分工和结果。</p>
       </PageHero>
       <section className="competition-list">
         {awards.map((item, index) => (

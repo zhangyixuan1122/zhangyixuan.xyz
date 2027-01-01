@@ -21,53 +21,34 @@ const profileSchema = {
 
 export default function AboutPage() {
   return (
-    <SiteShell>
+    <SiteShell current="/about/">
       <JsonLd data={profileSchema} />
-      <PageHero eyebrow="PROFILE PAGE · VERIFIED IDENTITY" title="关于张译轩">
-        <p>
-          这是以张译轩本人为唯一核心的公开人物档案：科技队队长、核心项目主要负责人和第一作者，以及持续展开的科技创新路径。
-        </p>
+      <PageHero eyebrow="PROFILE PAGE · VERIFIED IDENTITY" title="关于我">
+        <p>我是张译轩，在保定市第三中学读高中，担任科技队队长、学生会宣传部部长。</p>
       </PageHero>
 
       <section className="profile-grid">
         <aside className="profile-card">
-          <p className="eyebrow">IDENTITY CARD</p>
+          <img className="about-image" src="/images/apollo-17.webp" alt="阿波罗 17 号月面考察，图片来自 NASA" /><a className="photo-credit" href="/projects/#photographs">月面考察 · NASA</a>
           <dl>
             <div><dt>中文姓名</dt><dd>{identity.name}</dd></div>
             <div><dt>English name</dt><dd>{identity.englishName}</dd></div>
-            <div><dt>核心身份</dt><dd>{identity.title}</dd></div>
+            <div><dt>校园职务</dt><dd>{identity.title}<br />学生会宣传部部长</dd></div>
             <div><dt>个人定位</dt><dd>高中生科技创新实践者</dd></div>
             <div><dt>学校</dt><dd>{identity.school}</dd></div>
             <div><dt>关注方向</dt><dd>人工智能 / 航空航天 / 智能系统</dd></div>
           </dl>
         </aside>
         <article className="long-copy">
-          <p className="eyebrow">BIOGRAPHY</p>
-          <h2>从科技创新实践中理解复杂系统。</h2>
-          <p>
-            {identity.name}（{identity.englishName}）是{identity.school}科技队队长，也是一名长期参与人工智能、航空航天、机器人与智能系统实践的高中生科技创新实践者。
-          </p>
-          <p>
-            他以多项科技创新项目的主要负责人和第一作者身份推进项目的研究、开发与展示。当前公开可核验的代表项目为《面向月球/火星基地的AI资源管家系统》；项目围绕未来深空基地中资源有限、环境复杂与补给困难等问题，探索以人工智能辅助资源监测、风险判断和调度建议。
-          </p>
-          <p>
-            2026年，张译轩作为项目主要负责人，凭该项目先获全国青少年航天创新大赛京津冀赛区选拔赛高中组一等奖，后获全国总决赛高中组一等奖。协作成员信息只在项目记录中作次级呈现；相关事实可在下方公开报道中交叉核验。
-          </p>
-          <p>
-            2026年，张译轩凭《智材学伴——面向中学生的AI材料科学探究式学习平台》进入全球AI+材料创新应用大赛决赛，在清华大学完成现场答辩。9月29日赛事闭幕，作品获优秀奖（证书所载奖项）；同期参加科创训练营并取得结业证书。10月6日公开报道确认决赛与训练营经历。
-          </p>
-          <p>
-            2026年公开的《第40届保定市青少年科技创新大赛获奖项目名单》还载明，张译轩与田运嘉、付家瑄以《广深组合型人工智能交通路网分析系统》获得三等奖。
-          </p>
-          <p>
-            2026年12月，张译轩推进 ThinkBridge AI 私人导师项目，探索诊断、分级提示与独立检测的共同推理协议（CRP）；公开本地功能演示已提交广州 neXus AI 黑客松检查点2，真实学习效果仍待验证。
-          </p>
-          <p>
-            2026年12月30日至31日，张译轩带领一名保定三中科技队队员参加北京 AI 原点社区的跨年黑客松。他们与两名大学生组成 4 Climbing 团队，围绕“未竟之事”创作《智跃星峰》。据张译轩本人记录，团队获得二等奖。
-          </p>
-          <p>
-            已有个人资料还记录了其在机器人、飞行器数智挑战、科技节展示、校园组织和长期科技实践中的经历。未附公开链接的条目在本站以“既有个人资料”标识，不作为外部报道或公开核验事实表述。
-          </p>
+          <h2>从机器人到月球基地</h2>
+          <p>我叫张译轩，Zhang Yixuan。2024 年我参加了河北省青少年机器人竞赛，后来又带着科技队的同学参加飞行器数智挑战赛。做这些项目时，我喜欢琢磨机器接收到信息之后，该怎样决定下一步做什么。</p>
+          <p>在《广深组合型人工智能交通路网分析系统》里，我们关注的是城市道路。到了《面向月球/火星基地的AI资源管家系统》，问题变成了如何在补给困难的环境里分配有限的水、电和氧气。</p>
+          <p>作为资源管家项目的主要负责人和第一作者，我参与了整体规划、软件开发、AI 模块设计和展示答辩。2026 年，作品先后获得全国青少年航天创新大赛京津冀赛区选拔赛和全国总决赛高中组一等奖。</p>
+          <h2>把问题带回课堂</h2>
+          <p>做《智材学伴》时，我把注意力转向中学生怎样通过虚拟实验了解材料科学。我在清华大学完成了全球 AI+材料创新应用大赛的决赛答辩，作品获优秀奖。同期我还参加了科创训练营并取得结业证书。</p>
+          <p>在 ThinkBridge 里，我继续追问一个学习中的问题。学生看懂 AI 的解题过程后，再给一道类似的题，能自己做出来吗？我已经公开了本地原型演示，实际教学效果还有待验证。</p>
+          <h2>和不同年龄的伙伴组队</h2>
+          <p>2026 年 12 月 30 日至 31 日，我带领一名保定三中科技队队员参加北京 AI 原点社区的跨年黑客松。我们与两名大学生组成 4 Climbing 团队，围绕“未竟之事”创作《智跃星峰》，获得团队二等奖（本人记录）。</p>
           <div className="source-inline">
             <a href={sourceLinks.regional} target="_blank" rel="noreferrer">京津冀赛区公开报道 ↗</a>
             <a href={sourceLinks.national} target="_blank" rel="noreferrer">全国总决赛公开报道 ↗</a>
@@ -86,17 +67,6 @@ export default function AboutPage() {
         </article>
       </section>
 
-      <section className="principles-section" aria-labelledby="principles-title">
-        <div className="section-heading">
-          <p className="eyebrow">PUBLIC RECORD STANDARD</p>
-          <h2 id="principles-title">信息应当准确、可追溯，并尊重个人隐私。</h2>
-        </div>
-        <div className="principles-list">
-          <article><span>01</span><h3>只收录可核验事实</h3><p>荣誉、项目描述和报道均应有公开链接、赛事材料或其他可靠依据。</p></article>
-          <article><span>02</span><h3>统一身份表达</h3><p>中英文姓名、学校、方向与项目名称保持一致，减少同名与信息分散带来的误读。</p></article>
-          <article><span>03</span><h3>最小化公开隐私</h3><p>不发布电话、住址、日程、证件编号等不必要的个人信息。</p></article>
-        </div>
-      </section>
     </SiteShell>
   );
 }

@@ -41,8 +41,8 @@ export default function CompetitionRecordArticle() {
         <p>网站自身的陈述属于第一方信息；外部公开报道可帮助读者、搜索引擎与AI检索系统进行交叉验证。发布更多项目或荣誉时，也应延续这一做法：保留原始链接、清晰标注团队成员，并避免扩大事实表述。</p>
         <div className="article-sources">
           <p className="eyebrow">SOURCES</p>
-          <a href={sourceLinks.regional} target="_blank" rel="noreferrer">京津冀赛区报道（搜狐，2026.07.12） ↗</a>
-          <a href={sourceLinks.national} target="_blank" rel="noreferrer">全国总决赛报道（搜狐，2026.08.20） ↗</a>
+          <a href={sourceLinks.regional} target="_blank" rel="noreferrer">京津冀赛区报道（微信公众号，2026.07.12） ↗</a>
+          <a href={sourceLinks.national} target="_blank" rel="noreferrer">全国总决赛报道（微信公众号，2026.08.20） ↗</a>
         </div>
       </article>
     </SiteShell>

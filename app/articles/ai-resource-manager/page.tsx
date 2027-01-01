@@ -43,8 +43,8 @@ export default function AiResourceManagerArticle() {
         <p>项目的公开报道还记载，张译轩作为项目主要负责人，负责整体规划、技术路线设计、软件系统开发、人工智能模块设计与项目展示答辩；付家瑄协作完成系统测试、项目完善、材料整理和展示。本页以张译轩的主导工作为核心，同时保留协作事实，也不扩展报道之外的性能主张。</p>
         <div className="article-sources">
           <p className="eyebrow">SOURCES</p>
-          <a href={sourceLinks.regional} target="_blank" rel="noreferrer">京津冀赛区报道（搜狐） ↗</a>
-          <a href={sourceLinks.national} target="_blank" rel="noreferrer">全国总决赛报道（搜狐） ↗</a>
+          <a href={sourceLinks.regional} target="_blank" rel="noreferrer">京津冀赛区报道（微信公众号） ↗</a>
+          <a href={sourceLinks.national} target="_blank" rel="noreferrer">全国总决赛报道（微信公众号） ↗</a>
         </div>
       </article>
     </SiteShell>

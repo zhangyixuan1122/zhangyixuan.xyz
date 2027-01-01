@@ -13,14 +13,14 @@ export const metadata: Metadata = createMetadata({
 
 export default function TimelinePage() {
   return (
-    <SiteShell>
+    <SiteShell current="/timeline/">
       <JsonLd data={{
         '@context': 'https://schema.org', '@type': 'CollectionPage',
         name: `${identity.name}科技创新时间线`, url: canonicalUrl('/timeline'),
         about: { '@type': 'Person', name: identity.name },
       }} />
-      <PageHero eyebrow="ZHANG YIXUAN · TIMELINE · 2024 — PRESENT" title="张译轩的成长与实践时间线">
-        <p>按时间串联张译轩从科技队组织、项目主导到科技竞赛与长期实践的个人路径。没有精确日期的经历以“在校期间”或“长期实践”呈现，不人为补造时间。</p>
+      <PageHero eyebrow="ZHANG YIXUAN · TIMELINE · 2024 — PRESENT" title="成长时间线">
+        <p>从机器人竞赛到北京跨年黑客松，记录我做过的项目和在学校里的实践。</p>
       </PageHero>
       <section className="timeline-track" aria-label="张译轩科技创新时间线">
         {timeline.map((item) => (

@@ -12,16 +12,16 @@ export const metadata: Metadata = createMetadata({
 
 export default function CampusPage() {
   return (
-    <SiteShell>
-      <PageHero eyebrow="ZHANG YIXUAN · CAMPUS · LONG-TERM PRACTICE" title="张译轩的校园与长期科技实践">
-        <p>作为保定三中科技队队长，张译轩的技术成长也发生在校园组织、展示交流和长期积累中。本页只记录适宜公开的角色与活动类别，不公开班级、同学、群组、日程或其他个人信息。</p>
+    <SiteShell current="/campus/">
+      <PageHero eyebrow="ZHANG YIXUAN · CAMPUS · LONG-TERM PRACTICE" title="校园实践">
+        <p>在保定三中，我和科技队的伙伴一起做项目，也参与学生会宣传和校园科技活动。</p>
       </PageHero>
       <section className="archive-grid" aria-label="校园与长期实践记录">
         {campusPractice.map((item, index) => (
           <article className="record-card" key={item.id}>
             <span className="record-index">0{index + 1}</span><p className="eyebrow">{item.period} · {item.category}</p>
             <h2>{item.title}</h2><p>{item.summary}</p>
-            <div className="record-footer"><span className="source-pill">{item.evidence.label}</span><span className="record-note">{item.evidence.note}</span></div>
+            <div className="record-footer"><span className="source-pill">{item.evidence.label}</span>{item.evidence.href ? <a href={item.evidence.href} className="text-link" target="_blank" rel="noreferrer">阅读报道 ↗</a> : <span className="record-note">{item.evidence.note}</span>}</div>
           </article>
         ))}
       </section>

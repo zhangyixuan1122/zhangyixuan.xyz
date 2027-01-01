@@ -68,7 +68,7 @@ export const awards: ArchiveRecord[] = [
   {
     id: 'robotics-2024', period: '2024', category: '科技竞赛',
     title: '第16届河北省青少年机器人竞赛二等奖',
-    summary: '张译轩参与的机器人竞赛成绩；待补充公开名单、证书脱敏图或报道链接后可升级为公开核验记录。',
+    summary: '张译轩参加第16届河北省青少年机器人竞赛并获二等奖。',
     personalRole: '参赛成员：张译轩',
     evidence: { label: '既有个人资料', note: '尚未提供公开链接' },
   },
@@ -102,7 +102,7 @@ export const campusPractice: ArchiveRecord[] = [
   {
     id: 'student-union-publicity', period: '在校期间', category: '校园职务',
     title: '学生会宣传部部长',
-    summary: '作为学生会宣传部部长参与校园宣传与活动组织相关工作；不公开具体班级、工作群、日程或同学个人信息。',
+    summary: '作为学生会宣传部部长参与校园宣传与活动组织。',
     evidence: { label: '既有个人资料', note: '校园经历记录' },
   },
   {
@@ -135,10 +135,12 @@ export const timeline: ArchiveRecord[] = [
   awards.find((item) => item.id === 'robotics-2024')!,
   awards.find((item) => item.id === 'aircraft-2025')!,
   awards.find((item) => item.id === 'baoding-innovation-2026')!,
+  ...campusPractice.filter((entry) => entry.id === 'materials-salons'),
   awards.find((item) => item.id === 'aerospace-regional-2026')!,
   awards.find((item) => item.id === 'aerospace-national-2026')!,
   awards.find((item) => item.id === 'materials-finalist-2026')!,
-  ...campusPractice,
+  ...campusPractice.filter((entry) => entry.id === 'innovation-camp'),
   { id: 'thinkbridge-2026', period: '2026.12', category: 'AI教育', title: 'ThinkBridge AI 私人导师', summary: '公开共同推理协议设计及本地独立检测功能演示；教育成效仍待验证。', personalRole: '项目开发：张译轩', evidence: { label: '公开来源', href: sourceLinks.thinkBridgeCrp, note: 'GitHub 公开项目设计' } },
   beijingHackathon,
+  ...campusPractice.filter((entry) => !entry.period.startsWith('20')),
 ];

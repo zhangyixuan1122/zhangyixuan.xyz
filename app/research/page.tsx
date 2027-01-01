@@ -15,14 +15,14 @@ const researchProjects = projects.filter((project) => project.id !== 'traffic-ne
 
 export default function ResearchPage() {
   return (
-    <SiteShell>
+    <SiteShell current="/research/">
       <JsonLd data={{
         '@context': 'https://schema.org', '@type': 'CollectionPage',
         name: `${identity.name}研究与探索`, url: canonicalUrl('/research'),
         about: ['人工智能', '航空航天', '材料科学教育'],
       }} />
-      <PageHero eyebrow="ZHANG YIXUAN · RESEARCH" title="张译轩的研究与探索">
-        <p>这里记录张译轩以项目主要负责人和第一作者身份推进的问题导向实践。对尚未公开发表的研究，仅说明已有资料所确认的方向，不公开数据、实验地点、样本、未发表结果或任何个人隐私。</p>
+      <PageHero eyebrow="ZHANG YIXUAN · RESEARCH" title="研究方向">
+        <p>我关心人工智能怎样辅助人做决定，也关心它怎样帮助中学生理解材料科学。</p>
       </PageHero>
       <section className="archive-grid" aria-label="研究项目记录">
         {researchProjects.map((item, index) => (
@@ -37,7 +37,7 @@ export default function ResearchPage() {
           </article>
         ))}
       </section>
-      <section className="note-panel"><p className="eyebrow">RESEARCH DISCLOSURE</p><p>研究档案以准确与可复核为先。后续仅在本人确认并且适宜公开时，才补充论文、海报、代码仓库、演示材料或项目成果链接。</p></section>
+      <section className="note-panel"><a href="/articles/thinkbridge/">更多探索 · ThinkBridge 中的分级提示与独立检测 →</a></section>
     </SiteShell>
   );
 }

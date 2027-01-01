@@ -16,7 +16,7 @@ export const identity = {
   title: '保定三中科技队队长',
   brandTitle: '保定三中科技队队长｜学生会宣传部部长｜高中生科技创新实践者｜AI × 航空航天 × 智能系统',
   description:
-    '张译轩（Zhang Yixuan / ZYX Lab），高中生科技创新实践者，关注 AI 教育、科学探究与智能系统；代表项目包含 ThinkBridge AI 私人导师、智材学伴及面向月球/火星基地的AI资源管家系统。',
+    '张译轩（Zhang Yixuan / ZYX Lab），保定三中科技队队长、学生会宣传部部长，高中生科技创新实践者，关注人工智能、航空航天与智能系统；代表项目包含 ThinkBridge AI 私人导师、智材学伴及面向月球/火星基地的AI资源管家系统。',
   school: '保定市第三中学',
   project: '面向月球/火星基地的AI资源管家系统',
 } as const;
@@ -79,7 +79,7 @@ export function createMetadata({
   const url = canonicalUrl(path);
 
   return {
-    title,
+    title: title.includes(identity.name) ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
     openGraph: {
@@ -93,7 +93,7 @@ export function createMetadata({
         url: '/og.png',
         width: 1200,
         height: 630,
-        alt: '张译轩｜保定三中科技队队长｜AI、航空航天与智能系统',
+        alt: '张译轩 Zhang Yixuan · ZYX Lab，配图为 NASA 阿波罗 17 号月面考察',
       }],
     },
     twitter: {
@@ -136,7 +136,7 @@ export function createArticleMetadata({
         url: '/og.png',
         width: 1200,
         height: 630,
-        alt: '张译轩｜保定三中科技队队长｜AI、航空航天与智能系统',
+        alt: '张译轩 Zhang Yixuan · ZYX Lab，配图为 NASA 阿波罗 17 号月面考察',
       }],
     },
     twitter: {

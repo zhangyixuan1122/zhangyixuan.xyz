@@ -87,19 +87,16 @@ const articles = [
 
 export default function ArticlesPage() {
   return (
-    <SiteShell>
+    <SiteShell current="/articles/">
       <PageHero eyebrow="WRITING · PROJECT NOTES · 2026" title="文章与项目笔记">
-        <p>文章以清楚的主题、来源与更新时间记录项目思考。涉及比赛和项目事实时，优先链接外部公开材料。</p>
+        <p>记录设计中的取舍、参赛的经历，以及一些还没想明白的问题。</p>
       </PageHero>
       <section className="articles-grid">
-        {articles.map((article, index) => (
+        {[...articles].sort((a,b) => b.date.localeCompare(a.date)).map((article) => (
           <article className="article-card" key={article.href}>
-            <span className="article-index">0{index + 1}</span>
-            <p className="eyebrow">{article.tag}</p>
             <time>{article.date}</time>
-            <h2>{article.title}</h2>
-            <p>{article.summary}</p>
-            <a className="text-link" href={article.href}>阅读全文 <span aria-hidden="true">→</span></a>
+            <div><h2><a href={article.href}>{article.title}</a></h2><p>{article.summary}</p></div>
+            <span aria-hidden="true">↗</span>
           </article>
         ))}
       </section>
@@ -113,10 +110,7 @@ export default function ArticlesPage() {
         <p>以下个人实践文章不替代学校或赛事的公开报道。</p>
         <div className="source-inline"><a href={sourceLinks.toutiaoProfileArticle} target="_blank" rel="noreferrer">AI 与航空航天科技创新实践 ↗</a><a href={sourceLinks.toutiaoResourceManager} target="_blank" rel="noreferrer">AI 资源管家系统设计思路 ↗</a><a href={sourceLinks.toutiaoTeamPractice} target="_blank" rel="noreferrer">科技队队长的项目复盘 ↗</a></div>
       </section>
-      <section className="note-panel">
-        <p className="eyebrow">EDITORIAL STANDARD</p>
-        <p>后续新增文章应保留明确作者、发布日期、主题、来源链接和更新记录；不以大量重复文本替代真正有价值的内容。</p>
-      </section>
+
     </SiteShell>
   );
 }
