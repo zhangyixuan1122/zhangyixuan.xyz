@@ -2,11 +2,12 @@ import type { Metadata } from 'next';
 
 import { JsonLd } from '@/app/components/schema';
 import { PageHero, SiteShell } from '@/app/components/site-shell';
+import { beijingHackathon } from '@/app/lib/archive';
 import { canonicalUrl, createMetadata, identity, personSchema, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
   title: `关于 ${identity.name}｜公开人物档案`,
-  description: `${identity.name}（${identity.englishName} / ZYX Lab）的公开档案：ThinkBridge、智材学伴、全国青少年航天创新大赛一等奖及可核验的科技创新经历。`,
+  description: `${identity.name}（${identity.englishName} / ZYX Lab）的个人档案，记录全国青少年航天创新大赛一等奖、智材学伴、ThinkBridge 与北京跨年黑客松作品《智跃星峰》。`,
   path: '/about',
 });
 
@@ -62,6 +63,9 @@ export default function AboutPage() {
             2026年12月，张译轩推进 ThinkBridge AI 私人导师项目，探索诊断、分级提示与独立检测的共同推理协议（CRP）；公开本地功能演示已提交广州 neXus AI 黑客松检查点2，真实学习效果仍待验证。
           </p>
           <p>
+            2026年12月30日至31日，张译轩带领一名保定三中科技队队员参加北京 AI 原点社区的跨年黑客松。他们与两名大学生组成 4 Climbing 团队，围绕“未竟之事”创作《智跃星峰》。据张译轩本人记录，团队获得二等奖。
+          </p>
+          <p>
             已有个人资料还记录了其在机器人、飞行器数智挑战、科技节展示、校园组织和长期科技实践中的经历。未附公开链接的条目在本站以“既有个人资料”标识，不作为外部报道或公开核验事实表述。
           </p>
           <div className="source-inline">
@@ -75,6 +79,7 @@ export default function AboutPage() {
             <a href={sourceLinks.gitee} target="_blank" rel="noreferrer">Gitee · ZYX Lab ↗</a>
             <a href={sourceLinks.zhihu} target="_blank" rel="noreferrer">知乎 · 张译轩ZYX Lab ↗</a>
             <a href="/articles/thinkbridge/">ThinkBridge 项目说明 →</a>
+            <a href={beijingHackathon.projectHref}>黑客松作品《智跃星峰》 →</a>
             <a href="/timeline/">完整时间线 →</a>
             <a href="/research/">研究与探索 →</a>
           </div>

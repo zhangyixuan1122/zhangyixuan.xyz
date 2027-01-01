@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 
 import { PageHero, SiteShell } from '@/app/components/site-shell';
+import { beijingHackathon } from '@/app/lib/archive';
 import { createMetadata, identity, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
   title: `项目｜${identity.name}的核心项目档案`,
-  description: '张译轩（ZYX Lab）的项目档案：ThinkBridge AI 私人导师、智材学伴、AI资源管家系统与AI交通路网项目。',
+  description: '张译轩（ZYX Lab）的项目档案，收录跨年黑客松作品《智跃星峰》、ThinkBridge AI 私人导师、智材学伴、AI资源管家系统与AI交通路网项目。',
   path: '/projects',
 });
 
@@ -13,7 +14,7 @@ export default function ProjectsPage() {
   return (
     <SiteShell>
       <PageHero eyebrow="ZHANG YIXUAN · PROJECT ARCHIVE" title="张译轩的核心项目">
-        <p>项目以张译轩的个人研究、开发与展示路径为主轴。核心项目均优先标明“主要负责人 / 第一作者：张译轩”；协作成员与指导信息仅作为次级协作记录呈现。</p>
+        <p>从月球基地的资源调度到科幻作品里的能源选择，看看张译轩在不同项目中提出了哪些问题，又如何与伙伴共同探索。</p>
       </PageHero>
 
       <section className="project-detail-hero">
@@ -111,6 +112,26 @@ export default function ProjectsPage() {
             <a href="/articles/thinkbridge/">项目与验证记录 →</a>
             <a href={sourceLinks.githubThinkBridge} target="_blank" rel="noreferrer">GitHub 档案 ↗</a>
             <a href={sourceLinks.thinkBridgeCrp} target="_blank" rel="noreferrer">CRP 公开设计 ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="secondary-project" id="zhiyue-xingfeng" aria-labelledby="zhiyue-title">
+        <div className="project-number">05</div>
+        <div>
+          <p className="eyebrow">BEIJING · AI HACKATHON · {beijingHackathon.period}</p>
+          <h2 id="zhiyue-title">智跃星峰</h2>
+          <p className="personal-role">{beijingHackathon.personalRole}</p>
+          <p>在北京 AI 原点社区举办的“原点之光·科技奇妙夜”跨年黑客松上，张译轩带着一名保定三中科技队队员，与两名大学生组成 4 Climbing 团队。</p>
+          <p>四人用一款科幻互动游戏回应赛题“未竟之事”。在“折环街”，玩家擦拭玻璃，找回城市往日的影像。到了地下控制室，玩家必须做出选择。城市最后的能源，该用来保存过去的记忆，还是留给未来？</p>
+          <dl className="project-facts">
+            <div><dt>赛事</dt><dd>AI 创想跨年造物局黑客松</dd></div>
+            <div><dt>作品形式</dt><dd>科幻互动游戏</dd></div>
+            <div><dt>参赛结果</dt><dd>团队二等奖（本人提供）</dd></div>
+          </dl>
+          <div className="source-inline">
+            <a href={`/awards/#${beijingHackathon.id}`}>查看团队荣誉 →</a>
+            <a href="https://www.ccaiclass.com/events" target="_blank" rel="noreferrer">活动日历 · 赛程与主题 ↗</a>
           </div>
         </div>
       </section>

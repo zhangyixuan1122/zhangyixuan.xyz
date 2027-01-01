@@ -13,10 +13,23 @@ export type ArchiveRecord = {
   title: string;
   summary: string;
   personalRole?: string;
+  projectHref?: string;
   evidence: Evidence;
 };
 
+export const beijingHackathon = {
+  id: 'beijing-hackathon-2026',
+  period: '2026.12.30–31',
+  category: '黑客松',
+  title: 'AI 创想跨年造物局黑客松团队二等奖',
+  summary: '张译轩带领一名保定三中科技队队员来到北京 AI 原点社区，与两名大学生组成 4 Climbing 团队。四人围绕“未竟之事”共同创作了科幻互动作品《智跃星峰》。',
+  personalRole: '张译轩 · 带队参赛、参与创作',
+  projectHref: '/projects/#zhiyue-xingfeng',
+  evidence: { label: '既有个人资料', note: '团队奖项由张译轩本人提供' },
+} satisfies ArchiveRecord;
+
 export const awards: ArchiveRecord[] = [
+  beijingHackathon,
   {
     id: 'aerospace-national-2026', period: '2026.08', category: '科技竞赛',
     title: '全国青少年航天创新大赛全国总决赛高中组一等奖',
@@ -127,4 +140,5 @@ export const timeline: ArchiveRecord[] = [
   awards.find((item) => item.id === 'materials-finalist-2026')!,
   ...campusPractice,
   { id: 'thinkbridge-2026', period: '2026.12', category: 'AI教育', title: 'ThinkBridge AI 私人导师', summary: '公开共同推理协议设计及本地独立检测功能演示；教育成效仍待验证。', personalRole: '项目开发：张译轩', evidence: { label: '公开来源', href: sourceLinks.thinkBridgeCrp, note: 'GitHub 公开项目设计' } },
+  beijingHackathon,
 ];

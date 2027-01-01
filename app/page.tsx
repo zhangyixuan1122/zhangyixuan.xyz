@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 
 import { OrbitMark, ProfileMark, SiteShell } from '@/app/components/site-shell';
+import { beijingHackathon } from '@/app/lib/archive';
 import {
   createMetadata,
   identity,
@@ -68,6 +69,17 @@ export default function Home() {
         <p>
           <strong>张译轩</strong><span>→</span><strong>保定三中</strong><span>→</span><strong>科技队队长</strong><span>→</span><strong>AI / 航空航天</strong><span>→</span><strong>项目负责人 / 第一作者</strong><span>→</span><strong>科技竞赛荣誉</strong>
         </p>
+      </section>
+
+      <section className="achievement-band" aria-labelledby="hackathon-title">
+        <div>
+          <p className="eyebrow">BEIJING · AI HACKATHON · {beijingHackathon.period}</p>
+          <h2 id="hackathon-title">张译轩带队参加北京跨年黑客松</h2>
+        </div>
+        <div className="achievement-copy">
+          <p>在北京 AI 原点社区，张译轩和一名保定三中科技队队员与两名大学生组成 4 Climbing 团队。四人用科幻互动作品《智跃星峰》回应赛题“未竟之事”。</p>
+          <a href={beijingHackathon.projectHref}>查看作品与参赛成绩 <span aria-hidden="true">→</span></a>
+        </div>
       </section>
 
       <section className="achievement-band" aria-labelledby="verified-title">

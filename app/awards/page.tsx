@@ -38,7 +38,17 @@ export default function AwardsPage() {
       <section className="record-section personal-record-section" aria-labelledby="personal-awards-title">
         <div className="section-heading"><p className="eyebrow">PERSONAL RECORD · LINK PENDING</p><h2 id="personal-awards-title">既有个人资料记录</h2><p>这些内容来自已有个人资料，但当前未随附长期可访问的公开原始链接。</p></div>
         <div className="archive-grid compact-grid">
-          {personalRecords.map((item, index) => <article className="record-card" key={item.id}><span className="record-index">0{index + 1}</span><p className="eyebrow">{item.period}</p><h2>{item.title}</h2>{item.personalRole && <p className="personal-role">{item.personalRole}</p>}<p>{item.summary}</p><div className="record-footer"><span className="source-pill">{item.evidence.label}</span><span className="record-note">{item.evidence.note}</span></div></article>)}
+          {personalRecords.map((item, index) => (
+            <article className="record-card" id={item.id} key={item.id}>
+              <span className="record-index">0{index + 1}</span>
+              <p className="eyebrow">{item.period}</p>
+              <h2>{item.title}</h2>
+              {item.personalRole && <p className="personal-role">{item.personalRole}</p>}
+              <p>{item.summary}</p>
+              {item.projectHref && <a className="text-link" href={item.projectHref}>了解参赛作品 →</a>}
+              <div className="record-footer"><span className="source-pill">{item.evidence.label}</span><span className="record-note">{item.evidence.note}</span></div>
+            </article>
+          ))}
         </div>
       </section>
       <section className="note-panel"><p className="eyebrow">RECORDING STANDARD</p><p>团队项目依照已有材料中的成员信息叙述；“入围决赛”单列为入围记录，不等同于奖项。本站不使用“获奖”“全国级”等模糊字眼扩大未附公开来源的个人记录。</p></section>
