@@ -22,7 +22,7 @@ const articles = [
     tag: 'PROJECT RECORD · 12',
     date: '2026.12.26',
     title: 'ThinkBridge AI 私人导师：共同推理协议与独立检测',
-    summary: '介绍AI教育中的独立解题问题、CRP交互设计、已公开的本地演示和下一步验证计划。',
+    summary: '以一道静电场练习为例，看看带练、独立作答与求助记录如何衔接。',
   },
   { href: '/articles/ai-aerospace-practice/', tag: 'PRACTICE RECORD · 09', date: '2026.09.13', title: "从兴趣到实践：张译轩的 AI 与航空航天科技创新路径", summary: "张译轩以个人学习与项目实践为主线，记录自己持续关注人工智能、航空航天与智能系统的原因和方法。" },
   { href: '/articles/resource-manager-thinking/', tag: 'PRACTICE RECORD · 10', date: '2026.09.13', title: "从资源管理问题出发：月球/火星基地 AI 资源管家系统的项目思考", summary: "张译轩围绕《面向月球/火星基地的AI资源管家系统》记录个人项目思考，以及资源监测、风险判断和任务协同之间的关系。" },
@@ -32,7 +32,7 @@ const articles = [
     tag: 'PERSON PROFILE · 08',
     date: '2026.09.11',
     title: '张译轩个人介绍：AI、航空航天与智能系统科技创新实践',
-    summary: '以人物为核心，系统梳理张译轩的身份、代表项目、公开荣誉与持续实践方向，并附相关档案入口。',
+    summary: '从参加机器人竞赛，到带队参加飞行器挑战赛和北京跨年黑客松。',
   },
   {
     href: '/articles/team-records-and-collaboration/',
@@ -67,7 +67,7 @@ const articles = [
     tag: 'PROJECT RECORD · 03',
     date: '2026.12.26',
     title: '智材学伴：全球AI+材料创新应用大赛决赛与训练营记录',
-    summary: '更新清华决赛答辩、优秀奖证书与训练营结业的真实证据。',
+    summary: '两期技术沙龙、清华大学决赛答辩与科创训练营的经历。',
   },
   {
     href: '/articles/ai-resource-manager/',

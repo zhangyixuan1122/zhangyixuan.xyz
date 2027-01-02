@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 import { JsonLd } from '@/app/components/schema';
 import { PageHero, SiteShell } from '@/app/components/site-shell';
-import { projects } from '@/app/lib/archive';
+import { projects, thinkBridge } from '@/app/lib/archive';
 import { canonicalUrl, createMetadata, identity } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
@@ -11,7 +11,7 @@ export const metadata: Metadata = createMetadata({
   path: '/research',
 });
 
-const researchProjects = projects.filter((project) => project.id !== 'traffic-network');
+const researchProjects = [thinkBridge, ...projects];
 
 export default function ResearchPage() {
   return (
@@ -22,7 +22,7 @@ export default function ResearchPage() {
         about: ['人工智能', '航空航天', '材料科学教育'],
       }} />
       <PageHero eyebrow="ZHANG YIXUAN · RESEARCH" title="研究方向">
-        <p>我关心人工智能怎样辅助人做决定，也关心它怎样帮助中学生理解材料科学。</p>
+        <p>当电力有限时，基地应该先给哪里供电？当学生卡在一道题上时，AI 应该提示到哪一步？这些是我在项目中反复思考的问题。</p>
       </PageHero>
       <section className="archive-grid" aria-label="研究项目记录">
         {researchProjects.map((item, index) => (

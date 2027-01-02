@@ -18,12 +18,14 @@ export const identity = {
   title: '保定三中科技队队长',
   brandTitle: '保定三中科技队队长｜学生会宣传部部长｜高中生科技创新实践者｜AI × 航空航天 × 智能系统',
   description:
-    `张译轩（Zhang Yixuan / ${brand}），保定三中科技队队长、学生会宣传部部长，高中生科技创新实践者，关注人工智能、航空航天与智能系统；代表项目包含 ThinkBridge AI 私人导师、智材学伴及面向月球/火星基地的AI资源管家系统。`,
+    `张译轩（Zhang Yixuan / ${brand}），保定三中科技队队长、学生会宣传部部长，高中生科技创新实践者，关注人工智能、航空航天与智能系统；作品包括面向月球/火星基地的AI资源管家系统、智材学伴、ThinkBridge 和《智跃星峰》。`,
   school: '保定市第三中学',
   project: '面向月球/火星基地的AI资源管家系统',
 } as const;
 
 export const sourceLinks = {
+  nationalReprint: 'https://www.sohu.com/a/1065453462_121117468',
+  regionalReprint: 'https://www.sohu.com/a/1049352006_121117468',
   github: 'https://github.com/ZYXStudio',
   githubProfile: 'https://github.com/ZYXStudio/ZYXStudio',
   githubResourceManager: 'https://github.com/ZYXStudio/ai-resource-manager',
@@ -162,10 +164,11 @@ export const personSchema = {
     '@type': 'Organization',
     name: identity.school,
   },
-  jobTitle: identity.title,
+  jobTitle: [identity.title, '学生会宣传部部长'],
   sameAs: [sourceLinks.github, sourceLinks.gitee, sourceLinks.zhihu],
   knowsAbout: ['人工智能', 'AI教育', '科学探究', '智能系统', '科技创新'],
   award: [
+    '2026 年北京 AI 创想跨年造物局黑客松团队二等奖（智跃星峰）',
     '2026年全国青少年航天创新大赛全国总决赛高中组一等奖（团队项目）',
     '2026年全国青少年航天创新大赛京津冀赛区选拔赛高中组一等奖（团队项目）',
     '第40届保定市青少年科技创新大赛三等奖（集体项目）',

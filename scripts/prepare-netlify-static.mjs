@@ -6,6 +6,7 @@ const clientDirectory = path.join(root, 'dist', 'client');
 const prerenderDirectory = path.join(root, 'dist', 'server', 'prerendered-routes');
 const outputDirectory = path.join(root, '.netlify-static');
 const updatedPages = new Set([
+  '/articles/zhang-yixuan-profile', '/articles/thinkbridge', '/articles/zhicai-xueban',
   '/', '/about', '/timeline', '/projects', '/research', '/competitions', '/awards',
   '/media', '/campus', '/articles', '/contact', '/articles/competition-record', '/articles/ai-resource-manager',
 ]);

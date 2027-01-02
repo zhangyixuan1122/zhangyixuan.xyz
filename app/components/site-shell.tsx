@@ -93,7 +93,7 @@ export function SiteHeader({ current }: { current: string }) {
           </a>
         ))}
         {sections.map(([url, name]) => (
-          <a href={url} key={url}>
+          <a href={url} key={url} aria-current={current === url ? 'page' : undefined}>
             {name}
             <ArrowUpRight size={15} />
           </a>

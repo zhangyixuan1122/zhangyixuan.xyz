@@ -3,6 +3,7 @@ import type { MetadataRoute } from 'next';
 import { canonicalUrl } from '@/app/lib/site';
 
 const updatedPages = new Set([
+  '/articles/zhang-yixuan-profile', '/articles/thinkbridge', '/articles/zhicai-xueban',
   '/', '/about', '/timeline', '/projects', '/research', '/competitions', '/awards',
   '/media', '/campus', '/articles', '/contact', '/articles/competition-record', '/articles/ai-resource-manager',
 ]);

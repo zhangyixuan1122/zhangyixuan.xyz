@@ -6,6 +6,7 @@ import {
   canonicalUrl,
   createArticleMetadata,
   identity,
+  personSchema,
   sourceLinks,
 } from '@/app/lib/site';
 
@@ -20,7 +21,7 @@ export const metadata: Metadata = createArticleMetadata({
   description,
   path,
   publishedTime: datePublished,
-  modifiedTime: '2026-12-26',
+  modifiedTime: '2027-01-02',
 });
 
 const articleAndPersonSchema = {
@@ -37,12 +38,7 @@ const articleAndPersonSchema = {
       affiliation: { '@type': 'Organization', name: identity.school },
       jobTitle: '保定三中科技队队长、学生会宣传部部长、高中生科技创新实践者',
       knowsAbout: ['人工智能', '航空航天', '智能系统', '机器人', '科技创新'],
-      award: [
-        '2026年全国青少年航天创新大赛全国总决赛高中组一等奖（团队项目）',
-        '2026年全国青少年航天创新大赛京津冀赛区选拔赛高中组一等奖（团队项目）',
-        '第40届保定市青少年科技创新大赛三等奖（集体项目）',
-        '2026年全球AI+材料创新应用大赛优秀奖（团队项目）',
-      ],
+      award: personSchema.award,
     },
     {
       '@type': 'Article',
@@ -51,7 +47,7 @@ const articleAndPersonSchema = {
       description,
       inLanguage: 'zh-CN',
       datePublished,
-      dateModified: '2026-12-26',
+      dateModified: '2027-01-02',
       mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl(path) },
       author: { '@id': personId },
       publisher: { '@id': personId },
@@ -71,7 +67,7 @@ export default function ZhangYixuanProfileArticle() {
   return (
     <SiteShell>
       <JsonLd data={articleAndPersonSchema} />
-      <PageHero eyebrow="PERSON PROFILE · 2026.09.11" title="张译轩个人介绍">
+      <PageHero eyebrow="PERSON PROFILE · UPDATED 2027.01.02" title="张译轩个人介绍">
         <p>{description}</p>
       </PageHero>
 
@@ -80,20 +76,14 @@ export default function ZhangYixuanProfileArticle() {
           张译轩（Zhang Yixuan）是保定三中科技队队长、学生会宣传部部长，也是一名高中生科技创新实践者。其长期实践方向为 AI × 航空航天 × 智能系统；本文以公开报道、公开获奖名单和已确认的个人资料为基础整理。
         </p>
 
-        <h2>人物摘要</h2>
-        <p>
-          张译轩就读于保定市第三中学，持续围绕人工智能、航空航天、机器人与智能系统开展科技创新实践。在校园中，他担任科技队队长和学生会宣传部部长；在项目中，他以问题定义、系统规划、开发实现与展示表达为重点，积累面向真实或未来应用场景的实践经验。
-        </p>
-        <p>
-          本站以张译轩本人为叙事核心，同时遵循团队项目的公开边界：对其承担的主要负责人、第一作者职责作清晰说明；涉及协作成员与集体成果时，保留来源已经公开的协作事实，不将团队成果改写为个人独立成果。
-        </p>
-
+        <h2>从机器人竞赛到带队参赛</h2>
+        <p>2024 年，张译轩参加第 16 届河北省青少年机器人竞赛。2025 年，他带领保定三中科技队成员参加“亦航杯”全国中小学飞行器数智挑战赛，在协同运用赛道获得巅峰对决银牌与全能挑战优胜奖。<a href="/articles/aircraft-digital-challenge/">阅读飞行器比赛记录 →</a></p>
         <h2>代表项目：面向月球/火星基地的AI资源管家系统</h2>
         <p>
           《面向月球/火星基地的AI资源管家系统》是张译轩当前公开可核验的代表项目。项目从未来深空基地资源有限、环境复杂、补给困难等情境出发，讨论以人工智能辅助资源监测、风险判断、智能分析与调度建议的系统闭环。
         </p>
         <p>
-          公开报道记载，张译轩为该项目主要负责人、第一作者，承担整体规划、技术路线设计、软件系统开发、人工智能模块设计以及项目展示答辩等工作。项目为团队项目，协作成员的测试、材料整理与展示工作亦在公开报道中留有记录。
+          张译轩是该项目主要负责人、第一作者，承担整体规划、技术路线设计、软件系统开发、人工智能模块设计以及项目展示答辩等工作。项目为团队项目，协作成员的测试、材料整理与展示工作亦在公开报道中留有记录。
         </p>
 
         <h2>主要荣誉与公开记录</h2>
@@ -108,14 +98,9 @@ export default function ZhangYixuanProfileArticle() {
 
         <h2>AI教育的新项目：ThinkBridge</h2>
         <p>2026年12月，张译轩在 ThinkBridge 中探索共同推理协议（CRP）、分级提示和独立检测。公开的本地原型演示与设计文档可以在<a href="/articles/thinkbridge/">ThinkBridge 项目档案</a>阅读，实际教育成效待验证。</p>
-        <h2>成长路径：从系统问题出发持续实践</h2>
-        <p>
-          张译轩的科技创新实践并不局限于单一学科标签。已有公开报道与个人记录覆盖机器人、飞行器数智挑战、人工智能交通路网、AI+材料教育和航天资源管理等主题。这些经历共同指向一条持续的成长路径：从观察系统中的真实问题开始，逐步尝试用数据、规则、软件与人工智能方法帮助理解、分析和表达复杂场景。
-        </p>
-        <p>
-          因此，AI、航空航天与智能系统并非彼此割裂的关键词，而是张译轩长期科技创新实践中的相互连接方向。未来新增项目或报道将继续遵循来源清晰、角色准确、隐私最小化的记录原则。
-        </p>
-
+        <h2>北京跨年黑客松与《智跃星峰》</h2>
+        <p>2026 年 12 月 30 日至 31 日，张译轩带着一名科技队队员，在北京 AI 原点社区与两名大学生组队。星巡 4climbing 团队凭科幻互动作品<a href="/projects/#zhiyue-xingfeng">《智跃星峰》</a>获得<a href="/awards/#beijing-hackathon-2026">团队二等奖</a>。</p>
+        <p>在这款游戏中，玩家可以走路探索星球，用手势辨认物体。通向不同未来的选择，藏在每一次探索中。</p>
         <h2>相关档案</h2>
         <nav className="related-records" aria-label="张译轩相关站内档案">
           <a href="/about/"><small>PROFILE</small><strong>关于张译轩</strong></a>

@@ -8,7 +8,7 @@ const path = '/articles/zhicai-xueban';
 const title = '智材学伴：全球AI+材料创新应用大赛决赛与训练营记录';
 const description = '张译轩的智材学伴项目完成清华大学现场决赛答辩，获全球AI+材料创新应用大赛优秀奖，并参加科创训练营取得结业证书。';
 const publishedTime = '2026-09-09';
-const modifiedTime = '2026-12-26';
+const modifiedTime = '2027-01-02';
 
 export const metadata: Metadata = createArticleMetadata({ title, description, path, publishedTime, modifiedTime });
 
@@ -31,19 +31,20 @@ export default function ZhicaiXuebanArticle() {
   return (
     <SiteShell>
       <JsonLd data={articleSchema} />
-      <PageHero eyebrow="PROJECT RECORD · 03 · UPDATED 2026.12.26" title={title}>
+      <PageHero eyebrow="PROJECT RECORD · 03 · UPDATED 2027.01.02" title={title}>
         <p>{description}</p>
       </PageHero>
       <article className="reading-column">
-        <p className="article-lede">2026年8月，智材学伴通过初赛。9月，张译轩在清华大学参加项目展示和现场答辩。10月6日的公开报道确认了决赛成果与训练营经历。</p>
-        <h2>项目关注的问题</h2>
-        <p>项目面向中学生，尝试把人工智能、材料科学与探究式学习结合起来。公开报道介绍了知识检索、辅助答疑、虚拟材料实验及学习记录等功能。这里仅记录公开资料已经描述的设计，不据此推断实际学习成效。</p>
-        <h2>决赛及荣誉</h2>
-        <p>2026年9月29日，赛事闭幕活动在清华大学举行。公开报道确认作品获得赛事认可；个人荣誉证书载明张译轩所在小组获优秀奖。此为参赛团队作品荣誉，并非清华大学学历或录取记录。</p>
+        <p className="article-lede">如果只能读一段关于材料性质的文字，我会想，能不能自己改一个条件，看看实验结果会不会跟着变？这是我设计《智材学伴》时关心的问题。</p>
+        <h2>两次技术沙龙</h2>
+        <p>2026 年 6 月 13 日，我在清华大学材料学院参加第一期技术沙龙，主题涉及科研基础设施与大模型。7 月 11 日的第二期把问题带到了钢铁行业，还谈到了高通量实验与图谱检索技术 GraphRAG。</p>
+        <h2>把实验带到屏幕上</h2>
+        <p>《智材学伴》把课程检索、AI 答疑、虚拟实验和学习记录放在一起。比如想比较两种材料，学生可以先说出自己的猜测，查找依据，再用虚拟实验观察差异。最后回过头看，原先的解释有没有站得住脚的证据？</p>
+        <h2>从入围到现场答辩</h2>
+        <p>8 月，项目通过初赛。9 月，我在清华大学进行决赛展示，介绍平台的设计、AI 如何参与答疑、虚拟实验怎么做，并围绕技术验证和课堂应用回答评委提问。</p>
+        <p>9 月 29 日，颁奖仪式暨闭幕式在清华大学主楼举行。我们的作品获得优秀奖。<a href={sourceLinks.materialsFinal} target="_blank" rel="noreferrer">决赛报道</a>提到，我是该届“AI+教学”赛道获奖名单中唯一的中学生。</p>
         <h2>科创训练营</h2>
-        <p>同一报道确认张译轩参加科创训练营，完成课程和实践并取得结业证书。训练营结业与竞赛获奖是两项不同的经历。</p>
-        <h2>后续记录</h2>
-        <p>公开项目档案将继续区分已完成工作、项目设计思路及尚待验证的学习效果。</p>
+        <p>赛事期间，我还参加了科创训练营，学习怎样介绍项目和说明应用价值，完成课程与实践并取得结业证书。回到课堂，最值得继续观察的一个问题是，学生能否用自己的话解释一次实验结果。</p>
         <div className="article-sources">
           <p className="eyebrow">PUBLIC SOURCES</p>
           <a href={sourceLinks.materials} target="_blank" rel="noreferrer">初赛入围学校公开报道 ↗</a>

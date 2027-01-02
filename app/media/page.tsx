@@ -11,6 +11,18 @@ export const metadata: Metadata = createMetadata({
 
 const reports = [
   {
+    date: '2026.08.20', label: '搜狐 · 总决赛报道',
+    title: '杭州全国总决赛，AI 资源管家获高中组一等奖',
+    summary: '报道收录了展位照片、基地任务总览和 AI 分析界面，也介绍了我负责的技术设计、开发和答辩工作。',
+    href: sourceLinks.nationalReprint,
+  },
+  {
+    date: '2026.07.12', label: '搜狐 · 京津冀赛区报道',
+    title: '全国青少年航天创新大赛京津冀赛区一等奖',
+    summary: '从赛区走向全国总决赛，了解我和队友如何设计月球、火星基地的资源管理仿真系统。',
+    href: sourceLinks.regionalReprint,
+  },
+  {
     date: '2026.10.06',
     label: '搜狐 · 决赛与训练营',
     title: '走进清华，走向前沿！全球AI+材料创新应用大赛决赛记录',
@@ -86,21 +98,23 @@ export default function MediaPage() {
   return (
     <SiteShell current="/media/">
       <PageHero eyebrow="ZHANG YIXUAN · MEDIA INDEX" title="报道与公开资料">
-        <p>学校报道、赛事名单和我在站外发表的文章，按来源标注。</p>
+        <p>学校报道、赛事名单和我在站外发表的文章，按来源分组。</p>
       </PageHero>
-      <section className="media-list">
-        {[...reports].sort((a,b) => b.date.localeCompare(a.date)).map((report, index) => (
+      <nav className="jump" aria-label="按来源浏览"><a href="#press">报道与名单</a><a href="#writing">个人写作</a></nav>
+      {[false,true].map(personal => <section key={String(personal)} className="media-list" id={personal?'writing':'press'}>
+        <h2 className="media-group">{personal?'个人写作':'报道与名单'}</h2>
+        {reports.filter(item=>item.label.includes("个人写作") === personal).sort((a,b) => b.date.localeCompare(a.date)).map((report, index) => (
           <article className="media-row" key={report.href}>
             <div className="media-meta"><span>{String(index+1).padStart(2,'0')}</span><time>{report.date}</time></div>
             <div>
               <p className="eyebrow">{report.label}</p>
-              <h2>{report.title}</h2>
+              <h3>{report.title}</h3>
               <p>{report.summary}</p>
               <a className="text-link" href={report.href} target="_blank" rel="noreferrer">打开原始页面 <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         ))}
-      </section>
+      </section>)}
 
     </SiteShell>
   );
