@@ -1,6 +1,6 @@
 # 张译轩个人官网
 
-**张译轩 / Zhang Yixuan · ZYX Lab**
+**张译轩 / Zhang Yixuan · ZYX Studio**
 
 官网：[https://zhangyixuan.xyz](https://zhangyixuan.xyz)
 

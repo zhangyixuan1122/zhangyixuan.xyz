@@ -7,7 +7,7 @@ import { identity, personSchema, siteUrl } from '@/app/lib/site';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${identity.name} ${identity.englishName}｜ZYX Lab`,
+    default: `${identity.name} ${identity.englishName}｜${identity.brand}`,
     template: `%s｜${identity.name}`,
   },
   description: identity.description,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     '智能系统',
     '青少年科技创新',
     '机器人竞赛',
-    'ZYX Lab',
+    identity.brand,
     'ThinkBridge',
     'AI教育',
     '智材学伴',
@@ -47,20 +47,20 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'zh_CN',
     siteName: `${identity.name} | ${identity.englishName}`,
-    title: `${identity.name} ${identity.englishName}｜ZYX Lab · AI教育与科技创新`,
+    title: `${identity.name} ${identity.englishName}｜${identity.brand} · AI教育与科技创新`,
     description: identity.description,
     images: [{
-      url: '/og.png',
+      url: '/og.png?v=studio',
       width: 1200,
       height: 630,
-      alt: '张译轩 Zhang Yixuan · ZYX Lab，配图为 NASA 阿波罗 17 号月面考察',
+      alt: `张译轩 Zhang Yixuan · ${identity.brand}，配图为 NASA 阿波罗 17 号月面考察`,
     }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${identity.name} ${identity.englishName}｜ZYX Lab`,
+    title: `${identity.name} ${identity.englishName}｜${identity.brand}`,
     description: identity.description,
-    images: ['/og.png'],
+    images: ['/og.png?v=studio'],
   },
 };
 

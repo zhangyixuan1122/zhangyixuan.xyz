@@ -7,7 +7,7 @@ import { canonicalUrl, createMetadata, identity, personSchema, sourceLinks } fro
 
 export const metadata: Metadata = createMetadata({
   title: `关于 ${identity.name}｜公开人物档案`,
-  description: `${identity.name}（${identity.englishName} / ZYX Lab）的个人档案，记录全国青少年航天创新大赛一等奖、智材学伴、ThinkBridge 与北京跨年黑客松作品《智跃星峰》。`,
+  description: `${identity.name}（${identity.englishName} / ${identity.brand}）的个人档案，记录全国青少年航天创新大赛一等奖、智材学伴、ThinkBridge 与北京跨年黑客松作品《智跃星峰》。`,
   path: '/about',
 });
 
@@ -56,9 +56,9 @@ export default function AboutPage() {
             <a href={sourceLinks.materialsPreliminaryReprint} target="_blank" rel="noreferrer">初赛搜狐转载报道 ↗</a>
             <a href={sourceLinks.materialsFinal} target="_blank" rel="noreferrer">AI+材料大赛决赛与训练营报道 ↗</a>
             <a href={sourceLinks.localInnovation} target="_blank" rel="noreferrer">保定市科创大赛获奖名单（PDF） ↗</a>
-            <a href={sourceLinks.github} target="_blank" rel="noreferrer">GitHub · ZYX Lab ↗</a>
-            <a href={sourceLinks.gitee} target="_blank" rel="noreferrer">Gitee · ZYX Lab ↗</a>
-            <a href={sourceLinks.zhihu} target="_blank" rel="noreferrer">知乎 · 张译轩ZYX Lab ↗</a>
+            <a href={sourceLinks.github} target="_blank" rel="noreferrer">GitHub · {identity.brand} ↗</a>
+            <a href={sourceLinks.gitee} target="_blank" rel="noreferrer">Gitee · {identity.brand} ↗</a>
+            <a href={sourceLinks.zhihu} target="_blank" rel="noreferrer">知乎 · 张译轩 · {identity.brand} ↗</a>
             <a href="/articles/thinkbridge/">ThinkBridge 项目说明 →</a>
             <a href={beijingHackathon.projectHref}>黑客松作品《智跃星峰》 →</a>
             <a href="/timeline/">完整时间线 →</a>

@@ -6,7 +6,7 @@ import { createMetadata, identity, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
   title: `项目｜${identity.name}的核心项目档案`,
-  description: '张译轩（ZYX Lab）的项目档案，收录跨年黑客松作品《智跃星峰》、ThinkBridge AI 私人导师、智材学伴、AI资源管家系统与AI交通路网项目。',
+  description: `张译轩（${identity.brand}）的项目档案，收录跨年黑客松作品《智跃星峰》、ThinkBridge AI 私人导师、智材学伴、AI资源管家系统与AI交通路网项目。`,
   path: '/projects',
 });
 
@@ -30,7 +30,7 @@ export default function ProjectsPage() {
             <a href={sourceLinks.regional} target="_blank" rel="noreferrer">查看赛区报道 ↗</a>
             <a href={sourceLinks.national} target="_blank" rel="noreferrer">查看全国赛报道 ↗</a>
             <a href={sourceLinks.githubResourceManager} target="_blank" rel="noreferrer">GitHub 项目档案 ↗</a>
-            <a href={sourceLinks.giteeLab} target="_blank" rel="noreferrer">Gitee · ZYX Lab ↗</a>
+            <a href={sourceLinks.giteeLab} target="_blank" rel="noreferrer">Gitee · {identity.brand} ↗</a>
             <a href={sourceLinks.zhihuResourceManager} target="_blank" rel="noreferrer">知乎项目说明 ↗</a>
           </div>
         </div>
@@ -106,7 +106,7 @@ export default function ProjectsPage() {
         <div>
           <p className="eyebrow">04　AI 教育</p>
           <h2 id="thinkbridge-title">ThinkBridge — AI 私人导师</h2>
-          <p className="personal-role">项目开发：张译轩 / ZYX Lab</p>
+          <p className="personal-role">项目开发：张译轩 / {identity.brand}</p>
           <p>帮助学生从看懂答案走向独立解题：先诊断，提供分级提示，撤去帮助后独立检测，再记录学习反馈。项目处于原型验证阶段，实际教学效果仍待验证。</p>
           <div className="source-inline">
             <a href="/articles/thinkbridge/">项目与验证记录 →</a>
@@ -140,7 +140,7 @@ export default function ProjectsPage() {
         <p className="eyebrow">GITEE · PUBLIC ARCHIVES</p>
         <h2>国内公开技术档案</h2>
         <p>下列 Gitee 仓库与 GitHub 共同构成张译轩的公开技术身份与项目说明入口。仓库仅收录适宜公开的内容。</p>
-        <div className="source-inline"><a href={sourceLinks.giteeProfile} target="_blank" rel="noreferrer">张译轩公开档案 ↗</a><a href={sourceLinks.giteeLab} target="_blank" rel="noreferrer">ZYX Lab ↗</a><a href={sourceLinks.giteeWebsite} target="_blank" rel="noreferrer">个人官网源代码 ↗</a></div>
+        <div className="source-inline"><a href={sourceLinks.giteeProfile} target="_blank" rel="noreferrer">张译轩公开档案 ↗</a><a href={sourceLinks.giteeLab} target="_blank" rel="noreferrer">{identity.brand} ↗</a><a href={sourceLinks.giteeWebsite} target="_blank" rel="noreferrer">个人官网源代码 ↗</a></div>
       </section>
       <section className="note-panel"><p className="eyebrow">PUBLIC PORTFOLIO</p><p><a href={sourceLinks.githubPortfolio} target="_blank" rel="noreferrer">查看完整 GitHub 科技作品集 ↗</a></p></section>
       <details className="photo-sources" id="photographs" open>

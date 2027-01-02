@@ -6,7 +6,7 @@ import { canonicalUrl, createArticleMetadata, identity, sourceLinks } from '@/ap
 
 const path = '/articles/thinkbridge';
 const title = 'ThinkBridge AI 私人导师：共同推理协议（CRP）与独立检测';
-const description = '张译轩（ZYX Lab）的 ThinkBridge AI 教育项目：诊断、分级提示、撤去帮助后的独立检测；公开原型演示与真实学习效果验证计划。';
+const description = `张译轩（${identity.brand}）的 ThinkBridge AI 教育项目：诊断、分级提示、撤去帮助后的独立检测；公开原型演示与真实学习效果验证计划。`;
 const publishedTime = '2026-12-26';
 
 export const metadata: Metadata = createArticleMetadata({ title, description, path, publishedTime });

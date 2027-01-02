@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 import { PageHero, SiteShell } from '@/app/components/site-shell';
-import { createMetadata, sourceLinks } from '@/app/lib/site';
+import { createMetadata, identity, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
   title: '联系与信息更新',
@@ -17,7 +17,7 @@ export default function ContactPage() {
       </PageHero>
       <section className="contact-grid" aria-label="公开主页与文章">
         {[
-          ['GitHub', 'ZYX Lab · 项目与开发记录', sourceLinks.github],
+          ['GitHub', `${identity.brand} · 项目与开发记录`, sourceLinks.github],
           ['Gitee', '技术档案与官网源码', sourceLinks.gitee],
           ['知乎', '张译轩 · 项目思考', sourceLinks.zhihu],
           ['今日头条', '我的 AI 与航空航天实践', sourceLinks.toutiaoProfileArticle],

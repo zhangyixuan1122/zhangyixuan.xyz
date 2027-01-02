@@ -21,8 +21,8 @@ const sections = [
 
 function Brand() {
   return (
-    <a className="brand" href="/" aria-label="张译轩 ZYX Lab 首页">
-      ZYX Lab<span>.</span>
+    <a className="brand" href="/" aria-label={`${identity.name} ${identity.brand} 首页`}>
+      {identity.brand}<span>.</span>
     </a>
   );
 }
@@ -140,7 +140,7 @@ export function SiteFooter() {
         </nav>
       </div>
       <div className="footer-end">
-        <span>© 张译轩 · ZYX Lab</span>
+        <span>© 张译轩 · {identity.brand}</span>
         <a href="#top">
           回到顶部 <ArrowUp size={15} />
         </a>

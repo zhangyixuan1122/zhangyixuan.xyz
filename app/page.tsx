@@ -6,7 +6,7 @@ import { beijingHackathon } from '@/app/lib/archive';
 import { createMetadata, identity, sourceLinks } from '@/app/lib/site';
 
 export const metadata: Metadata = createMetadata({
-  title: '张译轩 Zhang Yixuan｜ZYX Lab · AI、航空航天与智能系统',
+  title: `张译轩 Zhang Yixuan｜${identity.brand} · AI、航空航天与智能系统`,
   description: identity.description,
 });
 
